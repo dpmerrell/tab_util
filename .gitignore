@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Installer logs
+pip-log.txt
+
+# pytest
+.pytest_cache/
+
+# Editor swap files
+*.swp
+*.swo
+*~
+
+# IDE
+.idea/
+.vscode/
